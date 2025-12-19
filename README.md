@@ -2,6 +2,8 @@
 
 A reinforcement learning project that uses Q-learning to solve mazes with keys and doors in real-time.
 
+![Preview](preview.png)
+
 ## Project Structure
 
 ```
